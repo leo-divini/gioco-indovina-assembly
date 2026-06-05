@@ -1,0 +1,12 @@
+# Assembly / DOS build output
+*.obj
+*.exe
+*.map
+*.lst
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
